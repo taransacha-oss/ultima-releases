@@ -2,13 +2,13 @@
 
 <img src="assets/banner-ru.webp" alt="Ultima" width="100%">
 
-[![Версия](https://img.shields.io/github/v/release/taransacha-oss/ultima-releases?include_prereleases&style=flat-square&label=Версия&color=e8833a)](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.1)
+[![Версия](https://img.shields.io/github/v/release/taransacha-oss/ultima-releases?include_prereleases&style=flat-square&label=Версия&color=e8833a)](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.2)
 [![Скачиваний](https://img.shields.io/github/downloads/taransacha-oss/ultima-releases/total?style=flat-square&label=Скачиваний&color=e8833a)](https://github.com/taransacha-oss/ultima-releases/releases)
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-e8833a?style=flat-square)
 
-### [⬇ Скачать Ultima 1.0.0-beta.1 для Windows](https://github.com/taransacha-oss/ultima-releases/releases/download/v1.0.0-beta.1/UltimaSetup-1.0.0-beta.1-x64.exe)
+### [⬇ Скачать Ultima 1.0.0-beta.2 для Windows](https://github.com/taransacha-oss/ultima-releases/releases/download/v1.0.0-beta.2/UltimaSetup-1.0.0-beta.2-x64.exe)
 
-[Что нового](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.1)
+[Что нового](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.2)
 
 [English](README.md) · **Русский**
 
@@ -85,10 +85,10 @@ Ultima следит за ПК с Windows, чистит, ускоряет и чи
 <details>
 <summary>Как проверить скачанный файл</summary>
 
-Рядом с каждым установщиком в [выпусках](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.1) лежит файл `.sha256`. Сравните его с ответом команды PowerShell:
+Рядом с каждым установщиком в [выпусках](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.2) лежит файл `.sha256`. Сравните его с ответом команды PowerShell:
 
 ```powershell
-Get-FileHash .\UltimaSetup-1.0.0-beta.1-x64.exe
+Get-FileHash .\UltimaSetup-1.0.0-beta.2-x64.exe
 ```
 
 Обновления внутри программы проверяются ещё и по подписи разработчика.
