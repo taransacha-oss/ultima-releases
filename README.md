@@ -2,13 +2,13 @@
 
 <img src="assets/banner-en.webp" alt="Ultima" width="100%">
 
-[![Version](https://img.shields.io/github/v/release/taransacha-oss/ultima-releases?include_prereleases&style=flat-square&label=Version&color=e8833a)](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.2)
+[![Version](https://img.shields.io/github/v/release/taransacha-oss/ultima-releases?include_prereleases&style=flat-square&label=Version&color=e8833a)](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.3)
 [![Downloads](https://img.shields.io/github/downloads/taransacha-oss/ultima-releases/total?style=flat-square&label=Downloads&color=e8833a)](https://github.com/taransacha-oss/ultima-releases/releases)
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-e8833a?style=flat-square)
 
-### [⬇ Download Ultima 1.0.0-beta.2 for Windows](https://github.com/taransacha-oss/ultima-releases/releases/download/v1.0.0-beta.2/UltimaSetup-1.0.0-beta.2-x64.exe)
+### [⬇ Download Ultima 1.0.0-beta.3 for Windows](https://github.com/taransacha-oss/ultima-releases/releases/download/v1.0.0-beta.3/UltimaSetup-1.0.0-beta.3-x64.exe)
 
-[What's new](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.2)
+[What's new](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.3)
 
 **English** · [Русский](README.ru.md)
 
@@ -85,10 +85,10 @@ Smart App Control in Windows 11 blocks unsigned apps and makes no exceptions. Yo
 <details>
 <summary>How to check the downloaded file</summary>
 
-Next to every installer in [Releases](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.2) there is a `.sha256` file. Compare it with the result of this PowerShell command:
+Next to every installer in [Releases](https://github.com/taransacha-oss/ultima-releases/releases/tag/v1.0.0-beta.3) there is a `.sha256` file. Compare it with the result of this PowerShell command:
 
 ```powershell
-Get-FileHash .\UltimaSetup-1.0.0-beta.2-x64.exe
+Get-FileHash .\UltimaSetup-1.0.0-beta.3-x64.exe
 ```
 
 Updates inside the app are also checked against the developer’s signature.
